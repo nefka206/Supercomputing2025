@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/camera.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/camera.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/color.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/color.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/image.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/image.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/jpge.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/jpge.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/material.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/material.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/point_3d.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/point_3d.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/point_light.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/point_light.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/ray.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/ray.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/sampler.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/sampler.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/scene.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/scene.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/scene_loader.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/scene_loader.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/sphere.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/sphere.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/vector_3d.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/vector_3d.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/view_plane.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/minirt/view_plane.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/test/minirt_test.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/test/minirt_test.cpp.o.d"
+  "CMakeFiles/minirt.dir/mini-rt/src/test_anim/minirt_test_anim.cpp.o"
+  "CMakeFiles/minirt.dir/mini-rt/src/test_anim/minirt_test_anim.cpp.o.d"
+  "libminirt.a"
+  "libminirt.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/minirt.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

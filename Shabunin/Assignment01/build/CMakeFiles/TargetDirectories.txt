@@ -1,0 +1,4 @@
+/home/vladimir/projects/Supercomputing2025/Shabunin/Assignment01/build/CMakeFiles/minirt.dir
+/home/vladimir/projects/Supercomputing2025/Shabunin/Assignment01/build/CMakeFiles/minirt_test_openmp.dir
+/home/vladimir/projects/Supercomputing2025/Shabunin/Assignment01/build/CMakeFiles/edit_cache.dir
+/home/vladimir/projects/Supercomputing2025/Shabunin/Assignment01/build/CMakeFiles/rebuild_cache.dir
