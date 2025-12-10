@@ -9,7 +9,6 @@
 using namespace minirt;
 
 void initScene(Scene &scene) {
-    // ... (та же функция initScene что и раньше)
     Color red {1, 0.2, 0.2};
     Color blue {0.2, 0.2, 1};
     Color green {0.2, 1, 0.2};
@@ -63,16 +62,12 @@ int main() {
 
     ViewPlane viewPlane {width, height, viewPlaneSizeX, viewPlaneSizeY, viewPlaneDistance};
     
-    // Открываем файл для записи данных
     std::ofstream data_file("performance_data.csv");
     data_file << "threads,schedule,time\n";
     
-    // Стратегии для тестирования
     std::vector<std::string> schedules = {"static", "static_chunk", "dynamic", "guided", "static_collapse", "dynamic_collapse"};
     std::vector<int> thread_counts = {1, 2, 4, 8};
     
-    std::cout << "=== Сбор данных для графиков ===" << std::endl;
-    std::cout << "Сохраняю данные в performance_data.csv" << std::endl;
     
     for (int threads : thread_counts) {
         omp_set_num_threads(threads);
@@ -135,7 +130,6 @@ int main() {
             double end = omp_get_wtime();
             double time = end - start;
             
-            // Записываем в файл
             data_file << threads << "," << schedules[sched_idx] << "," << std::fixed << std::setprecision(6) << time << "\n";
             
             std::cout << schedules[sched_idx] << ": " << time << " секунд" << std::endl;
@@ -144,7 +138,6 @@ int main() {
     
     data_file.close();
     
-    // Сохраняем изображение
     Image final_image(width, height);
     #pragma omp parallel for schedule(static, 16)
     for(int x = 0; x < width; x++) {
@@ -154,8 +147,6 @@ int main() {
     }
     
     final_image.saveJPEG("final_result.jpg");
-    std::cout << "\n✅ Данные сохранены в performance_data.csv" << std::endl;
-    std::cout << "✅ Изображение сохранено как final_result.jpg" << std::endl;
     
     return 0;
 }

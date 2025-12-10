@@ -1,6 +1,5 @@
 #!/bin/bash
 
-echo "=== OpenMP Performance Analysis ==="
 echo "1. Сбор данных"
 echo
 
